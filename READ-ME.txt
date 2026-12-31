@@ -1,0 +1,21 @@
+SaSarjan family brand kit, 31 December 2026
+Seven brands: SaSarjan, ITVidya, NanhaSitara, TalentExcel, SevaPremi, Incubator.in, 10xGrowth.
+
+In each brand folder
+  1-logo-with-tagline      symbol, name and tagline
+  2-logo-without-tagline   symbol and name
+  3-symbol-only            the flower by itself
+  4-name-only              the lettering by itself
+  5-icons                  profile picture and app icons, all with the original flower
+
+File endings
+  for-white   full colour, for white or pale backgrounds
+  for-dark    full colour with white lettering, for dark backgrounds
+  all-white   one colour, for photos and strong colours
+  all-dark    one colour, for black and white print, stamps and forms
+
+SVG stays sharp at any size, so use it for websites, print and Canva.
+PNG has a see-through background, so use it for WhatsApp, Word, PowerPoint and mail.
+
+Please never stretch, recolour, redraw or thicken the flower.
+Fonts are free to use; each licence is in the fonts folder.
